@@ -1,3 +1,3 @@
-- [Links](links)
+- [Dev Links](links)
 - [User stories](UserStories)
 - [Commands](Commands)
