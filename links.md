@@ -1,1 +1,2 @@
 - https://www.rubyguides.com/2018/12/ruby-argv/
+- https://thoughtbot.com/upcase/videos/lets-build-a-cli
