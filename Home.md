@@ -1,2 +1,2 @@
 - [Links](links)
-- [User stories](user_stories)
+- [User stories](UserStories)
