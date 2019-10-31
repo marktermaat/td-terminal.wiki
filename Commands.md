@@ -1,5 +1,5 @@
 - td l/list
-- td l/list notes (show all items with notes)
+- td l/list notes 1 (`td l notes (<task number>)` show all items with notes, or only of the given task)
 - td a/add @work Do something work-related (td a <category> <task description>)
 - td s/start 1 (td s <task number>)
 - td p/pause 1 (td p <task number>)
