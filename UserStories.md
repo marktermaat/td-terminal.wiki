@@ -1,5 +1,5 @@
 As a user, I want to be able to:
-- [ ] Create a todo-item in a category.
+- [X] Create a todo-item in a category.
 - [ ] Add a note to a todo-item.
 - [ ] View all todo-items.
 - [ ] View all notes of a todo-item.
