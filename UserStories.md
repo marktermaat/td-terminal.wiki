@@ -8,7 +8,7 @@ As a user, I want to be able to:
 - [ ] Enter todo-mode and always see the current todo-items on the screen.
 - [ ] Start, pauze and finish a given todo-item.
 - [ ] Start, pause and finish the current todo-item.
-- [ ] Delete a todo-item.
+- [X] Delete a todo-item.
 - [ ] Delete a note.
 - [ ] Edit a todo-item.
 - [ ] Edit a note.
