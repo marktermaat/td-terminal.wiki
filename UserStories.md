@@ -2,7 +2,7 @@ As a user, I want to be able to:
 - [X] Create a todo-item in a category.
 - [ ] Add a note to a todo-item.
 - [X] View all todo-items.
-- [ ] Specify each todo-item with a unique number.
+- [X] Specify each todo-item with a unique number.
 - [ ] View all notes of a todo-item.
 - [ ] View the notes of the current todo-item when showing all todo-items.
 - [ ] Enter todo-mode and always see the current todo-items on the screen.
