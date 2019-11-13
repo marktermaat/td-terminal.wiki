@@ -10,7 +10,7 @@ As a user, I want to be able to:
 - [ ] Start, pause and finish the current todo-item.
 - [X] Delete a todo-item.
 - [ ] Delete a note.
-- [ ] Edit a todo-item.
+- [X] Edit a todo-item.
 - [ ] Edit a note.
 - [ ] View creation timestamps of all todo-items and notes.
 - [ ] View time-spend per todo-item.
