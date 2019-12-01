@@ -1,6 +1,6 @@
 As a user, I want to be able to:
 - [X] Create a todo-item in a category.
-- [ ] Add a note to a todo-item.
+- [X] Add a note to a todo-item.
 - [X] View all todo-items.
 - [X] Specify each todo-item with a unique number.
 - [ ] View all notes of a todo-item.
