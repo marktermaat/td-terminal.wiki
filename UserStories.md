@@ -6,8 +6,8 @@ As a user, I want to be able to:
 - [ ] View all notes of a todo-item.
 - [ ] View the notes of the current todo-item when showing all todo-items.
 - [X] Enter todo-mode and always see the current todo-items on the screen.
-- [ ] Start, pauze and finish a given todo-item.
-- [ ] Start, pause and finish the current todo-item.
+- [X] Start, pauze and finish a given todo-item.
+- [X] Pause the currently active todo-item.
 - [ ] Starting a task will pause all other started tasks.
 - [X] Delete a todo-item.
 - [X] Delete a note.
