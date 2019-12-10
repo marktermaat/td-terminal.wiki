@@ -3,16 +3,15 @@ As a user, I want to be able to:
 - [X] Add a note to a todo-item.
 - [X] View all todo-items.
 - [X] Specify each todo-item with a unique number.
-- [ ] View all notes of a todo-item.
-- [ ] View the notes of the current todo-item when showing all todo-items.
 - [X] Enter todo-mode and always see the current todo-items on the screen.
 - [X] Start, pauze and finish a given todo-item.
 - [X] Pause the currently active todo-item.
-- [ ] Starting a task will pause all other started tasks.
 - [X] Delete a todo-item.
 - [X] Delete a note.
 - [X] Edit a todo-item.
 - [X] Edit a note.
+- [ ] Starting a task will pause all other started tasks.
+- [ ] Darken the font of finished tasks
 - [ ] View creation timestamps of all todo-items and notes.
 - [ ] View time-spend per todo-item.
 - [ ] View start, pause and finish timestamps.
